@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this teaching example, please cite the associated article and this repository."
+title: "QHO PINN Teaching Example"
+authors:
+  - family-names: "Sarkar"
+    given-names: "Subir"
+repository-code: "https://github.com/<username>/qho-pinn-teaching"
+date-released: "2026-07-06"
+version: "1.0.0"
+license: "MIT"
+keywords:
+  - "physics-informed neural network"
+  - "quantum harmonic oscillator"
+  - "PyTorch"
+  - "physics education"
+  - "quantum mechanics"
